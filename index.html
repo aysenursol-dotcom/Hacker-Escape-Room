@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hacker Escape Room</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="rain" aria-hidden="true"></canvas>
+  <header>
+    <span id="status"></span>
+    <progress id="bar" max="6" value="0"></progress>
+    <button id="soundToggle" type="button" aria-label="Toggle sound">🔊 Sound: ON</button>
+  </header>
+  <main id="rooms">
+    <section id="intro">
+      <h1>Hacker Escape Room</h1>
+      <p>You are locked in the server room. Break six random web programming locks before you lose all your lives. Every hint adds <strong>+15s</strong> to your time.</p>
+      <p id="best"></p>
+      <a href="#door0" id="enterBtn">Enter</a>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
