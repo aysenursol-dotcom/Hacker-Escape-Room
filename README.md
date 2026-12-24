@@ -5,7 +5,8 @@ An interactive, browser-based web programming escape room built with vanilla **H
 You are locked in a server room and must break **6 random web programming locks** before running out of lives.
 
 ## 🌐 Live Demo
-Play it live here: (https://hackerescaperoom)
+Play it live here: (https://hackerescaperoom.online
+)
 
 ---
 
